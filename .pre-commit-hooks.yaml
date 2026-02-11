@@ -1,7 +1,7 @@
 -   id: my-first-hook
     name: It's mine
     description: None of your business
-    entry: echo "Hello"
-    language: unsupported
+    entry: hello
+    language: python
     stages: [pre-commit, pre-push, manual]
     minimum_pre_commit_version: 3.2.0
